@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS Project Workspace",
+  "description": "Structured project plan, phased roadmap, task tracker, and calm AI assistant workspace for Rogers and JARVIS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
